@@ -17,7 +17,7 @@
           "url": "drawable://tutorial_artwork_medal"
         },
         "videoArtwork": "drawable://tutorial_video_artwork",
-        "video": "http://v.flipaclip.com/b289d398-b260-4f48-b0f0-769b67d780aa/master.m3u8",
+        "video": "https://v.flipaclip.com/b289d398-b260-4f48-b0f0-769b67d780aa/master.m3u8",
         "secondaryActionTitle": "Discover more",
         "secondaryAction": "flipaclip://discover"
       }
