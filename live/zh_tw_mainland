@@ -1,5 +1,5 @@
 {
-  "id": "102826_zh_tw_mainland",
+  "id": "121426_zh_tw_mainland",
   "start": [
     {
       "flowId": "default"
@@ -31,22 +31,17 @@
       }
     },
     {
-      "stepId": "push_permission_request",
-      "type": 103,
-      "showClose": false
-    },
-    {
       "stepId": "survey",
       "type": 101,
       "content": {
-        "id": "061124_zh_tw",
+        "id": "121426_zh_tw",
         "showClose": false,
         "hideProgress": true,
-        "startFormId": "intent_screen",
+        "startFormId": "level_screen",
         "forms": [
           {
-            "id": "intent_screen",
-            "title": "您選用 FlipaClip 的原因是什麼？",
+            "id": "level_screen",
+            "title": "你以前做過動畫嗎？",
             "description": "選擇一個",
             "type": 0,
             "hideSkip": false,
@@ -67,30 +62,30 @@
               "singleSelection": true,
               "options": [
                 {
-                  "id": "intent_learn",
-                  "title": "我想學習如何製作動畫。",
+                  "id": "level_beginner",
+                  "title": "沒有。我才剛開始 🌱",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/MoZcySgktDwSIUO.png"
                 },
                 {
-                  "id": "intent_post",
-                  "title": "我想在社群媒體上貼文",
+                  "id": "level_intermediate",
+                  "title": "一點點。我做過幾個動畫 ✏️",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/JJNqvDu33f2zj6s.png"
                 },
                 {
-                  "id": "intent_seeking",
-                  "title": "尋求適合學校或工作使用的行動工具。",
+                  "id": "level_experienced",
+                  "title": "很多。我一直都在做動畫 🎬",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/BKaNfZCcvgqZzxY.png"
-                },
-                {
-                  "id": "intent_content",
-                  "title": "我想看看精彩的動畫內容",
-                  "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/4XXkhNmIYp78fVW.png"
                 }
               ]
             }
           }
         ]
       }
+    },
+    {
+      "stepId": "push_permission_request",
+      "type": 103,
+      "showClose": false
     }
   ],
   "flows": {

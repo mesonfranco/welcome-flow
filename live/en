@@ -1,5 +1,5 @@
 {
-  "id": "102826_en",
+  "id": "121426_en",
   "start": [
     {
       "flowId": "default"
@@ -34,14 +34,14 @@
       "stepId": "survey",
       "type": 101,
       "content": {
-        "id": "042424_exp_survey",
+        "id": "121426_en",
         "showClose": false,
         "hideProgress": true,
-        "startFormId": "intent_screen",
+        "startFormId": "level_screen",
         "forms": [
           {
-            "id": "intent_screen",
-            "title": "What brings you to FlipaClip?",
+            "id": "level_screen",
+            "title": "Have you animated before?",
             "description": "Pick one.",
             "type": 0,
             "hideSkip": false,
@@ -62,24 +62,19 @@
               "singleSelection": true,
               "options": [
                 {
-                  "id": "intent_learn",
-                  "title": "I want to learn how to animate",
+                  "id": "level_beginner",
+                  "title": "Nope. I'm just getting started 🌱",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/MoZcySgktDwSIUO.png"
                 },
                 {
-                  "id": "intent_post",
-                  "title": "I want to post on social media",
+                  "id": "level_intermediate",
+                  "title": "A little. I've made a few animations ✏️",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/JJNqvDu33f2zj6s.png"
                 },
                 {
-                  "id": "intent_seeking",
-                  "title": "Seeking a mobile tool for school or work",
+                  "id": "level_experienced",
+                  "title": "A lot. I animate all the time 🎬",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/BKaNfZCcvgqZzxY.png"
-                },
-                {
-                  "id": "intent_content",
-                  "title": "I want to check out cool animated content",
-                  "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/4XXkhNmIYp78fVW.png"
                 }
               ]
             }

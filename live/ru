@@ -1,5 +1,5 @@
 {
-  "id": "102826_ru",
+  "id": "121426_ru",
   "start": [
     {
       "flowId": "default"
@@ -31,22 +31,17 @@
       }
     },
     {
-      "stepId": "push_permission_request",
-      "type": 103,
-      "showClose": false
-    },
-    {
       "stepId": "survey",
       "type": 101,
       "content": {
-        "id": "061124_ru",
+        "id": "121426_ru",
         "showClose": false,
         "hideProgress": true,
-        "startFormId": "intent_screen",
+        "startFormId": "level_screen",
         "forms": [
           {
-            "id": "intent_screen",
-            "title": "Что привело вас на FlipaClip?",
+            "id": "level_screen",
+            "title": "У тебя есть опыт в анимации?",
             "description": "Выберите один",
             "type": 0,
             "hideSkip": false,
@@ -67,30 +62,30 @@
               "singleSelection": true,
               "options": [
                 {
-                  "id": "intent_learn",
-                  "title": "Хочу научиться создавать анимацию.",
+                  "id": "level_beginner",
+                  "title": "Нет. Я только начинаю 🌱",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/MoZcySgktDwSIUO.png"
                 },
                 {
-                  "id": "intent_post",
-                  "title": "Хочу публиковать посты в соцсетях.",
+                  "id": "level_intermediate",
+                  "title": "Немного. У меня уже есть несколько анимаций ✏️",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/JJNqvDu33f2zj6s.png"
                 },
                 {
-                  "id": "intent_seeking",
-                  "title": "Ищу мобильный инструмент для школы или работы.",
+                  "id": "level_experienced",
+                  "title": "Много. Я постоянно делаю анимации 🎬",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/BKaNfZCcvgqZzxY.png"
-                },
-                {
-                  "id": "intent_content",
-                  "title": "Хочу смотреть крутой анимационный контент.",
-                  "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/4XXkhNmIYp78fVW.png"
                 }
               ]
             }
           }
         ]
       }
+    },
+    {
+      "stepId": "push_permission_request",
+      "type": 103,
+      "showClose": false
     }
   ],
   "flows": {

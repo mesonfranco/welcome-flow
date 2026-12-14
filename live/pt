@@ -1,5 +1,5 @@
 {
-  "id": "102826_pt",
+  "id": "121426_pt",
   "start": [
     {
       "flowId": "default"
@@ -31,22 +31,17 @@
       }
     },
     {
-      "stepId": "push_permission_request",
-      "type": 103,
-      "showClose": false
-    },
-    {
       "stepId": "survey",
       "type": 101,
       "content": {
-        "id": "061124_pt",
+        "id": "121426_pt",
         "showClose": false,
         "hideProgress": true,
-        "startFormId": "intent_screen",
+        "startFormId": "level_screen",
         "forms": [
           {
-            "id": "intent_screen",
-            "title": "O que traz você ao FlipaClip?",
+            "id": "level_screen",
+            "title": "Você já fez animações antes?",
             "description": "Escolha um.",
             "type": 0,
             "hideSkip": false,
@@ -67,30 +62,30 @@
               "singleSelection": true,
               "options": [
                 {
-                  "id": "intent_learn",
-                  "title": "Quero aprender como animar",
+                  "id": "level_beginner",
+                  "title": "Não. Estou começando agora 🌱",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/MoZcySgktDwSIUO.png"
                 },
                 {
-                  "id": "intent_post",
-                  "title": "Quero postar nas redes sociais",
+                  "id": "level_intermediate",
+                  "title": "Um pouco. Já fiz algumas animações ✏️",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/JJNqvDu33f2zj6s.png"
                 },
                 {
-                  "id": "intent_seeking",
-                  "title": "Procuro uma ferramenta para dispositivos móveis para escola ou trabalho.",
+                  "id": "level_experienced",
+                  "title": "Muito. Faço animações o tempo todo 🎬",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/BKaNfZCcvgqZzxY.png"
-                },
-                {
-                  "id": "intent_content",
-                  "title": "Quero conferir um conteúdo animado legal",
-                  "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/4XXkhNmIYp78fVW.png"
                 }
               ]
             }
           }
         ]
       }
+    },
+    {
+      "stepId": "push_permission_request",
+      "type": 103,
+      "showClose": false
     }
   ],
   "flows": {

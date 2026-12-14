@@ -1,5 +1,5 @@
 {
-  "id": "102826_ko",
+  "id": "121426_ko",
   "start": [
     {
       "flowId": "default"
@@ -31,22 +31,17 @@
       }
     },
     {
-      "stepId": "push_permission_request",
-      "type": 103,
-      "showClose": false
-    },
-    {
       "stepId": "survey",
       "type": 101,
       "content": {
-        "id": "061124_ko",
+        "id": "121426_ko",
         "showClose": false,
         "hideProgress": true,
-        "startFormId": "intent_screen",
+        "startFormId": "level_screen",
         "forms": [
           {
-            "id": "intent_screen",
-            "title": "FlipaClip에 어떤 이유로 오셨나요?",
+            "id": "level_screen",
+            "title": "애니메이션을 만들어 본 적 있나요?",
             "description": "하나를 선택하세요",
             "type": 0,
             "hideSkip": false,
@@ -67,30 +62,30 @@
               "singleSelection": true,
               "options": [
                 {
-                  "id": "intent_learn",
-                  "title": "에니메이션을 배우고 싶어요",
+                  "id": "level_beginner",
+                  "title": "아니요. 이제 막 시작했어요 🌱",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/MoZcySgktDwSIUO.png"
                 },
                 {
-                  "id": "intent_post",
-                  "title": "소셜 미디어에 게시하고 싶어요",
+                  "id": "level_intermediate",
+                  "title": "조금요. 몇 개 만들어 봤어요 ✏️",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/JJNqvDu33f2zj6s.png"
                 },
                 {
-                  "id": "intent_seeking",
-                  "title": "학교나 직장에서 사용할 모바일 도구를 찾고 있어요",
+                  "id": "level_experienced",
+                  "title": "많이요. 항상 애니메이션을 만들어요 🎬",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/BKaNfZCcvgqZzxY.png"
-                },
-                {
-                  "id": "intent_content",
-                  "title": "멋진 애니메이션 콘텐츠를 보고싶어요",
-                  "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/4XXkhNmIYp78fVW.png"
                 }
               ]
             }
           }
         ]
       }
+    },
+    {
+      "stepId": "push_permission_request",
+      "type": 103,
+      "showClose": false
     }
   ],
   "flows": {

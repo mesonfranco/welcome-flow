@@ -1,5 +1,5 @@
 {
-  "id": "102826_es",
+  "id": "121426_es",
   "start": [
     {
       "flowId": "default"
@@ -34,14 +34,14 @@
       "stepId": "survey",
       "type": 101,
       "content": {
-        "id": "061124_es",
+        "id": "121426_es",
         "showClose": false,
         "hideProgress": true,
-        "startFormId": "intent_screen",
+        "startFormId": "level_screen",
         "forms": [
           {
-            "id": "intent_screen",
-            "title": "Qué te trae a FlipaClip?",
+            "id": "level_screen",
+            "title": "¿Ya has animado antes?",
             "description": "Elegí una opción.",
             "type": 0,
             "hideSkip": false,
@@ -62,34 +62,45 @@
               "singleSelection": true,
               "options": [
                 {
-                  "id": "intent_learn",
-                  "title": "Quiero aprender a animar",
+                  "id": "level_beginner",
+                  "title": "No. Estoy por empezar 🌱",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/MoZcySgktDwSIUO.png"
                 },
                 {
-                  "id": "intent_post",
-                  "title": "Quiero postear en redes sociales",
+                  "id": "level_intermediate",
+                  "title": "Un poco. He hecho algunas animaciones ✏️",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/JJNqvDu33f2zj6s.png"
                 },
                 {
-                  "id": "intent_seeking",
-                  "title": "Busco una app para la escuela o el trabajo",
+                  "id": "level_experienced",
+                  "title": "Mucho. Hago animaciones todo el tiempo 🎬",
                   "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/BKaNfZCcvgqZzxY.png"
-                },
-                {
-                  "id": "intent_content",
-                  "title": "Quiero mirar videos de animaciones",
-                  "artwork": "https://s3.amazonaws.com/s.flipaclip.com/articles/4XXkhNmIYp78fVW.png"
                 }
               ]
             }
           }
         ]
       }
+    },
+    {
+      "stepId": "push_permission_request",
+      "type": 103,
+      "showClose": false
     }
   ],
   "flows": {
     "default": [
+      {
+        "stepId": "push_permission_request",
+        "proceed": [
+          {
+            "stepId": "paywall"
+          }
+        ],
+        "dismiss": {
+          "stepId": "paywall"
+        }
+      },
       {
         "stepId": "paywall",
         "proceed": [
